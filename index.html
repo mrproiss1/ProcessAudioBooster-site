@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Spotify Audio Booster — ProcessAudioBooster (0%–1000% Spotify Volume Booster)</title>
-<meta name="description" content="Free open-source Spotify Audio Booster (ProcessAudioBooster) for Windows 10/11, Linux &amp; macOS plus Spicetify Marketplace extension. Boost Spotify volume past 100% up to 1000% with no virtual audio cables or drivers.">
+<title>Spotify Audio Booster - ProcessAudioBooster (0% to 1000%)</title>
+<meta name="description" content="Free open-source Spotify Audio Booster (ProcessAudioBooster) for Windows 10/11, Linux and macOS plus Spicetify Marketplace extension. Boost Spotify volume past 100% up to 1000% with no virtual audio cables or drivers.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Spotify Audio Booster — ProcessAudioBooster (0%–1000%)">
-<meta property="og:description" content="Boost Spotify volume past 100% up to 1000% with a 133 KB open-source desktop app and Spicetify Marketplace extension. No virtual cables or drivers.">
+<meta property="og:title" content="Spotify Audio Booster - ProcessAudioBooster (0% to 1000%)">
+<meta property="og:description" content="Boost Spotify volume past 100% up to 1000% with a 133 KB open-source app and Spicetify Marketplace extension. No virtual cables or drivers.">
 <meta property="og:image" content="https://pab.mrproiss1.dev/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="app-icon.png" type="image/png">
@@ -66,6 +66,26 @@
 <link rel="modulepreload" href="assets/moments/lib.js">
 <link rel="modulepreload" href="assets/moments/cursor-spotlight/moment.js">
 <style>
+  /* Let multi-row sections grow naturally so they never overlap the footer */
+  main > section:not(.hero),
+  footer.closing {
+    height: auto !important;
+    min-height: 0 !important;
+    padding-top: 88px !important;
+    padding-bottom: 88px !important;
+  }
+  main > section:not(.hero) > .wrap,
+  footer.closing > .wrap {
+    height: auto !important;
+  }
+  footer.closing {
+    border-top: 1px solid rgb(0 0 0 / .08);
+    padding-bottom: 48px !important;
+  }
+  footer.closing .closing__cta {
+    margin-bottom: 56px;
+  }
+
   .nav__logo img { width: 28px; height: 28px; border-radius: 6px; }
   @media (max-width: 639px) { .nav .nav__name { display: none; } }
   .hero__proof { font-size: var(--t-small); color: var(--muted); margin-top: var(--s-5); }
@@ -83,7 +103,7 @@
   .dl__top { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--s-4); }
   .dl__ic { width: 28px; height: 28px; color: var(--p-accent); }
   .dl__top .t-label { color: var(--muted); }
-  .dl__after { max-width: 68ch; margin-top: var(--s-7); }
+  .dl__after { max-width: 68ch; margin-top: var(--s-7); color: var(--muted); }
   @media (max-width: 639px) { .dl > .card > .btn { align-self: stretch; } }
 
   .spicetify-grid { align-items: stretch; }
@@ -110,20 +130,20 @@
           <div class="wrap grid">
             <div class="menu-col span-4">
               <p class="t-label">Windows 10 &amp; 11</p>
-              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64.msi">MSI installer<span>Recommended, per-user install</span></a>
-              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64-Setup.exe">EXE installer<span>Classic setup wizard</span></a>
-              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster.exe">Portable EXE<span>133 KB standalone file</span></a>
+              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64.msi">MSI installer<span>Best choice for most people</span></a>
+              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64-Setup.exe">EXE installer<span>Normal setup file</span></a>
+              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster.exe">Portable EXE<span>Single 133 KB file, no install</span></a>
             </div>
             <div class="menu-col span-4">
               <p class="t-label">Linux &amp; macOS (Beta)</p>
-              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-linux-amd64.deb">Linux .deb package<span>PipeWire &amp; PulseAudio</span></a>
-              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-macos.pkg">macOS 14.2+ .pkg<span>Core Audio Process Tap</span></a>
-              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/tag/v1.2.0">All v1.2.0 files<span>Release notes on GitHub</span></a>
+              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-linux-amd64.deb">Linux .deb<span>PipeWire / PulseAudio (untested beta)</span></a>
+              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-macos.pkg">macOS 14.2+ .pkg<span>Core Audio tap (untested beta)</span></a>
+              <a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/tag/v1.2.0">All v1.2.0 files<span>GitHub release page</span></a>
             </div>
             <div class="menu-col span-4">
-              <p class="t-label">In-Spotify Extension</p>
-              <a href="#spicetify">Spicetify Marketplace<span>Boost directly from Spotify's volume bar</span></a>
-              <a href="https://github.com/mrproiss1/spicetify-audio-booster">Extension source<span>spicetify-audio-booster on GitHub</span></a>
+              <p class="t-label">Spicetify</p>
+              <a href="#spicetify">Spicetify Marketplace<span>Put the slider right inside Spotify</span></a>
+              <a href="https://github.com/mrproiss1/spicetify-audio-booster">Extension repo<span>spicetify-audio-booster on GitHub</span></a>
             </div>
           </div>
         </div>
@@ -144,16 +164,16 @@
   <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text grid hero__grid">
       <div class="hero__text span-5">
-        <h1 id="hero-h">Spotify Audio Booster. Past 100%, nothing else.</h1>
-        <p class="hero__lead">ProcessAudioBooster is a free, lightweight Spotify volume booster (0% to 1000%) with no virtual audio cables or drivers—available as a 133 KB system-tray app and a Spicetify Marketplace extension.</p>
+        <h1 id="hero-h">Spotify Audio Booster. Up to 1000%.</h1>
+        <p class="hero__lead">A tiny volume booster that only boosts Spotify (0% to 1000%) with no virtual audio cables or drivers. Use it from your Windows tray, or right inside Spotify with Spicetify Marketplace.</p>
         <div class="btn-row">
-          <a class="btn btn--primary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64.msi">Download MSI installer<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-          <a class="btn btn--secondary" href="#spicetify">Spicetify extension</a>
+          <a class="btn btn--primary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64.msi">Download MSI<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="#spicetify">Use with Spicetify</a>
         </div>
-        <p class="hero__proof">Version 1.2.0, MIT licence, ~133 KB native C++20. <a class="link" href="https://github.com/mrproiss1/ProcessAudioBooster">See the source on GitHub</a></p>
+        <p class="hero__proof">Version 1.2.0, free &amp; open source (133 KB). <a class="link" href="https://github.com/mrproiss1/ProcessAudioBooster">Source code on GitHub</a></p>
       </div>
       <div class="hero__art span-6 start-7" data-moment="cursor-spotlight" data-moment-opts='{"rest": [0.3, 0.2], "radius": 420}'>
-        <img class="hero__shot" src="popup.png" alt="The ProcessAudioBooster tray popup: Spotify.exe status, boost gain slider, boost and startup checkboxes, and an Exit button" width="1200" height="688" fetchpriority="high">
+        <img class="hero__shot" src="popup.png" alt="ProcessAudioBooster tray popup showing Spotify boost slider and controls" width="1200" height="688" fetchpriority="high">
       </div>
     </div></div>
   </section>
@@ -161,7 +181,7 @@
   <section class="section" id="spicetify" aria-labelledby="spicetify-h" style="background: var(--p-surface); border-top: 1px solid rgb(0 0 0 / .06); border-bottom: 1px solid rgb(0 0 0 / .06);">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="spicetify-h">Spicetify Marketplace version. <span class="muted">Control boost right inside Spotify.</span></h2>
+        <h2 id="spicetify-h">Spicetify Marketplace version. <span class="muted">Right inside Spotify's volume bar.</span></h2>
       </div>
       <div class="grid spicetify-grid">
         <article class="card span-6 spicetify-card">
@@ -170,35 +190,35 @@
             <span class="t-label">Spicetify Extension</span>
           </div>
           <h3>Spotify Audio Booster</h3>
-          <p>Install directly from <strong>Spicetify Marketplace &rarr; Extensions</strong> by searching for <code>Spotify Audio Booster</code>. It pairs with ProcessAudioBooster over <code>127.0.0.1</code> so you never have to leave Spotify.</p>
+          <p>Search <code>Spotify Audio Booster</code> in <strong>Spicetify Marketplace &rarr; Extensions</strong> to install it. It talks to the companion app locally so you can adjust everything without leaving Spotify.</p>
           <ul class="spicetify-list">
-            <li>Replaces Spotify's bottom volume bar with a 0% to 1000% slider, mute toggle, and clickable percentage pill (or switch to a separate playbar button anytime).</li>
-            <li>Topbar options icon next to Marketplace with Spotify's built-in 0% to 100% default volume slider.</li>
-            <li>18 languages with automatic Spotify language detection, one-click installer download, and auto-update alerts.</li>
+            <li>Replaces Spotify's volume bar with a 0% to 1000% slider and a clickable number box (or switch to a separate button anytime).</li>
+            <li>Adds a small icon next to Marketplace with Spotify's normal 0% to 100% volume slider and settings.</li>
+            <li>18 languages built in (auto-picks your Spotify language), plus update notifications.</li>
           </ul>
           <div class="btn-row" style="margin-top: auto;">
-            <a class="btn btn--primary" href="https://github.com/mrproiss1/spicetify-audio-booster">View Spicetify extension<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <a class="btn btn--primary" href="https://github.com/mrproiss1/spicetify-audio-booster">Extension on GitHub<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
           </div>
         </article>
         <article class="card span-6 spicetify-card">
           <div class="dl__top">
             <svg class="dl__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            <span class="t-label">Why a companion app?</span>
+            <span class="t-label">Quick setup</span>
           </div>
-          <h3>How it works in 3 steps</h3>
-          <p>Spotify Desktop plays DRM-protected audio through its native engine, so browser JavaScript alone cannot boost volume past 100%. The Spicetify extension handles the UI inside Spotify while ProcessAudioBooster does the real OS audio boost locally.</p>
+          <h3>Why does it need the companion app?</h3>
+          <p>Spotify plays DRM audio natively, so JavaScript inside Spotify can't boost audio past 100% on its own. The extension gives you the slider in Spotify, and the tiny companion app does the actual boost on your PC.</p>
           <div class="spicetify-steps">
             <div class="spicetify-step">
-              <strong>1. Install from Spicetify Marketplace</strong>
-              <p>Open Marketplace &rarr; Extensions, search <code>Spotify Audio Booster</code>, and click Install.</p>
+              <strong>1. Grab it from Spicetify Marketplace</strong>
+              <p>Go to Marketplace &rarr; Extensions, search <code>Spotify Audio Booster</code>, and hit Install.</p>
             </div>
             <div class="spicetify-step">
               <strong>2. Install the companion app</strong>
-              <p>Click the booster icon in Spotify and hit Download Installer (or grab the MSI/EXE below). No virtual cables or admin rights.</p>
+              <p>Click the booster icon in Spotify and press Download Installer (or grab it below), then run it from your Downloads folder.</p>
             </div>
             <div class="spicetify-step">
-              <strong>3. Boost from 0% to 1000%</strong>
-              <p>Drag the volume bar or click the percentage to type any level. Your boost is remembered across restarts and reboots.</p>
+              <strong>3. Done</strong>
+              <p>Drag the bar or click the % number to type anything from 0 to 1000. It remembers your level after reboot.</p>
             </div>
           </div>
         </article>
@@ -209,26 +229,26 @@
   <section class="section" id="download" aria-labelledby="download-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="download-h">Download version 1.2.0. <span class="muted">Windows 10/11 (tested), plus Linux &amp; macOS (Beta).</span></h2>
+        <h2 id="download-h">Downloads (v1.2.0). <span class="muted">Tested on Windows 10/11. Linux &amp; macOS are untested betas.</span></h2>
       </div>
       <div class="grid dl">
         <article class="card card--row span-4">
           <div class="dl__top"><svg class="dl__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73zm1 .27V12"/><path d="M3.29 7L12 12l8.71-5"/></svg><span class="t-label">Recommended · Windows</span></div>
           <h3>MSI installer</h3>
-          <p>Installs to %LOCALAPPDATA%&#92;Programs, adds a Start Menu shortcut, starts with Windows, and bridges to Spicetify.</p>
-          <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64.msi">Get the .msi</a>
+          <p>Easiest option. Installs per-user, adds a Start Menu shortcut, starts with Windows, and works with Spicetify.</p>
+          <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64.msi">Download .msi</a>
         </article>
         <article class="card card--row span-4">
-          <div class="dl__top"><svg class="dl__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10l5 5l5-5"/></svg><span class="t-label">Setup wizard · Windows</span></div>
+          <div class="dl__top"><svg class="dl__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10l5 5l5-5"/></svg><span class="t-label">Setup · Windows</span></div>
           <h3>EXE installer</h3>
-          <p>The same per-user install, Start Menu shortcut, and autostart through a standalone setup program.</p>
-          <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64-Setup.exe">Get the setup .exe</a>
+          <p>Same install and Start Menu shortcut, just as a normal .exe setup file instead of .msi.</p>
+          <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64-Setup.exe">Download setup .exe</a>
         </article>
         <article class="card card--row span-4">
-          <div class="dl__top"><svg class="dl__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16h.01m-7.8-4.42a2 2 0 0 0-.21.9V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.53a2 2 0 0 0-.21-.9L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11zM21.95 12H2.05"/></svg><span class="t-label">No install · Windows</span></div>
+          <div class="dl__top"><svg class="dl__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16h.01m-7.8-4.42a2 2 0 0 0-.21.9V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.53a2 2 0 0 0-.21-.9L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11zM21.95 12H2.05"/></svg><span class="t-label">Portable · Windows</span></div>
           <h3>Portable EXE</h3>
-          <p>One 133 KB native C++20 file you can run from any folder with zero installation.</p>
-          <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster.exe">Get the portable .exe</a>
+          <p>Just one 133 KB .exe file. Put it anywhere and run it without installing anything.</p>
+          <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster.exe">Download portable .exe</a>
         </article>
       </div>
 
@@ -236,24 +256,24 @@
         <article class="card card--row span-6">
           <div class="dl__top"><svg class="dl__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span class="t-label">Linux (Beta)</span></div>
           <h3>Linux (.deb &amp; .tar.gz)</h3>
-          <p>Native PipeWire / PulseAudio companion daemon (22 KB) that boosts Spotify's stream directly with zero added latency.</p>
+          <p>Works with PipeWire / PulseAudio (22 KB). Not tested on a real Linux PC yet, so let me know on GitHub if anything acts weird.</p>
           <div class="btn-row" style="margin-top: auto;">
-            <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-linux-amd64.deb">Get .deb</a>
-            <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-linux-x86_64.tar.gz">Get .tar.gz</a>
+            <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-linux-amd64.deb">Download .deb</a>
+            <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-linux-x86_64.tar.gz">Download .tar.gz</a>
           </div>
         </article>
         <article class="card card--row span-6">
           <div class="dl__top"><svg class="dl__ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><span class="t-label">macOS 14.2+ (Beta)</span></div>
           <h3>macOS (.pkg &amp; .zip)</h3>
-          <p>Menu-bar companion app (23 KB) using Core Audio Process Tap with zero virtual audio cables. Experimental build.</p>
+          <p>Universal menu-bar build (Apple Silicon + Intel) using Core Audio Process Tap. Untested beta, feedback welcome on GitHub.</p>
           <div class="btn-row" style="margin-top: auto;">
-            <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-macos.pkg">Get .pkg</a>
-            <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-macos.zip">Get .zip</a>
+            <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-macos.pkg">Download .pkg</a>
+            <a class="btn btn--secondary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-macos.zip">Download .zip</a>
           </div>
         </article>
       </div>
 
-      <p class="dl__after">After installing on Windows, left-click the green speaker by the clock for the 0% to 1000% slider, right-click for the quick menu, search Windows for Process Audio Booster, or control it directly inside Spotify with the Spicetify extension. Full notes are on the <a class="link" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/tag/v1.2.0">1.2.0 release page</a>.</p>
+      <p class="dl__after">After installing on Windows, look for the green speaker icon in your system tray (bottom right by the clock), search Windows for Process Audio Booster, or control it directly inside Spotify if you use Spicetify. Release notes are on the <a class="link" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/tag/v1.2.0">v1.2.0 GitHub page</a>.</p>
     </div>
   </section>
 </main>
@@ -262,8 +282,8 @@
   <div class="wrap">
     <div class="closing__cta close--word">
       <div class="section-head--split">
-        <div><h2 id="close-h">Turn Spotify up past 100%</h2><p class="t-lead">Free and open source, version 1.2.0 — standalone tray app + Spicetify Marketplace extension.</p></div>
-        <a class="btn btn--primary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64.msi">Download MSI installer<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+        <div><h2 id="close-h">Need Spotify louder than 100%?</h2><p class="t-lead">Free, open source, and around 133 KB. Works standalone or with Spicetify.</p></div>
+        <a class="btn btn--primary" href="https://github.com/mrproiss1/ProcessAudioBooster/releases/download/v1.2.0/ProcessAudioBooster-1.2.0-x64.msi">Download MSI<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
       <p class="close__word" aria-hidden="true">ProcessAudioBooster</p>
     </div>
@@ -271,15 +291,15 @@
       <div class="grid">
         <div class="span-8 stack-4">
           <a class="nav__logo" href="#top"><img src="app-icon.png" alt="" width="28" height="28">ProcessAudioBooster</a>
-          <p class="footer__lede">Native Spotify volume booster and Spicetify Marketplace extension.</p>
+          <p class="footer__lede">Made by <a class="link" href="https://mrproiss1.dev">mrproiss1</a>.</p>
         </div>
         <div class="span-2 footer__col"><h3>Download</h3><ul><li><a href="#download">All downloads</a></li><li><a href="#spicetify">Spicetify extension</a></li><li><a href="https://github.com/mrproiss1/ProcessAudioBooster/releases/tag/v1.2.0">Release 1.2.0</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Source</h3><ul><li><a href="https://github.com/mrproiss1/ProcessAudioBooster">App GitHub</a></li><li><a href="https://github.com/mrproiss1/spicetify-audio-booster">Spicetify GitHub</a></li><li><a href="https://github.com/mrproiss1/ProcessAudioBooster/issues">Issues</a></li></ul></div>
       </div>
       <div class="footer__legal">
-        <span>&copy; 2026 mrproiss1. Source code under MIT licence; logo &amp; icon artwork &copy; 2026 mrproiss1 (all rights reserved). Not affiliated with Spotify.</span>
+        <span>&copy; 2026 mrproiss1. Code under MIT licence; logo &amp; icon artwork &copy; 2026 mrproiss1 (all rights reserved). Not affiliated with Spotify.</span>
         <div class="socials"></div>
-        <span>Product names and logos are trademarks of their owners.</span>
+        <span>Product names and logos belong to their owners.</span>
       </div>
     </div>
   </div>
